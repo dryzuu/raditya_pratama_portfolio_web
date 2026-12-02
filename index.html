@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <a href="#home" class="logo">Porto<span>folio.</span></a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+
+            <h1>Raditya Pratama Wijaya</h1>
+
+            <h3>Dan aku adalah <span>Siswa</span></h3>
+
+            <p>
+                Selamat datang di website portofolioku.
+                Aku adalah seorang pelajar yang senang
+                belajar hal baru, mengembangkan kreativitas,
+                dan mencoba berbagai pengalaman.
+            </p>
+
+            <div class="social-media">
+                <a href="https://www.instagram.com/dryzuu_?bqrl=ZmozNXNmcmVmdDdx" target="_blank">
+                    <i class='bx bxl-instagram'></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@adidid._?_r=1&_t=ZS-9Bpamde1qlz" target="_blank">
+                    <i class='bx bxl-tiktok'></i>
+                </a>
+
+                <a href="https://github.com/dryzuu" target="_blank">
+                    <i class='bx bxl-github'></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/radityapratama-wijaya-995135453?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+                    <i class='bx bxl-linkedin'></i>
+                </a>
+            </div>
+
+            <div class="home-buttons">
+                <a href="#portfolio" class="btn">My Projects</a>
+                <a href="CvRadit.pdf" download class="btn btn-outline">
+                    Download CV
+                </a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <img src="fotojurusan.jpg" alt="Foto Profil">
+        </div>
+
+     </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="about-img">
+            <img src="radit.png" alt="About Me">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+
+            <h3>Student & Creative Person</h3>
+
+            <p>
+                Halo, Aku raditya pratama wijaya. Aku adalah seorang
+                siswa smk krian 1 sidoarjo yang memiliki semangat untuk belajar
+                dan berkembang. Aku senang mencoba hal baru,
+                mengikuti kegiatan organisasi seperti palang merah remaja, serta
+                mengembangkan kemampuan diri,seperti mencoba membuat website,selain itu saya juga memiliki hobi menggambar.
+            </p>
+
+            <a href="#contact" class="btn">Hubungi saya</a>
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Development</h3>
+                <p>Mempelajari HTML, CSS, dan JavaScript.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class='bx bx-palette'></i>
+                <h3>Creative Design</h3>
+                <p>Mengembangkan kreativitas dan desain.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class='bx bx-group'></i>
+                <h3>Teamwork</h3>
+                <p>Mampu bekerja sama dalam sebuah tim.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class='bx bx-book-open'></i>
+                <h3>Learning</h3>
+                <p>Senang mempelajari hal-hal baru.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+
+        <h2 class="heading">My <span>Portfolio</span></h2>
+
+        <p class="portfolio-subtitle">
+            Beberapa hasil karya dan dokumentasi kegiatanku.
+        </p>
+
+        <div class="portfolio-container">
+
+            <div class="portfolio-box" data-title="Project One" data-description="Deskripsi lengkap mengenai Project One: Ini adalah proyek bercocok tanam kangkung menggunakan sistem keranjang berlubang yang ramah lingkungan dan efisien di lahan sempit.">
+                <img src="project1.jpg" alt="Project 1">
+
+                <div class="portfolio-layer">
+                    <h4>projek ketahanan pangan</h4>
+                    <p>Dokumentasi proyek pertama.</p>
+                    <a href="#" class="project-btn">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-title="Project Two" data-description="Deskripsi lengkap mengenai Project Two: Proyek pengembangan kode pemrograman web portofolio pribadi menggunakan HTML, CSS, dan JavaScript.">
+                <img src="project2.jpg" alt="Project 2">
+
+                <div class="portfolio-layer">
+                    <h4>Project pembuatan portfolio</h4>
+                    <p>Dokumentasi proyek kedua.</p>
+                    <a href="#" class="project-btn">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+           </div>
+
+            <div class="portfolio-box" data-title="Project Three" data-description="Deskripsi lengkap mengenai Project Three: saya belajar tentang html agar saya bisa menguasai lebih dalam tentang html ">
+                <img src="setifikat1.jpg" alt="Project 3">
+
+                <div class="portfolio-layer">
+                    <h4>Sertifikat</h4>
+                    <p>Dokumentasi sertifikat html.</p>
+                    <a href="#" class="project-btn">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-box" data-title="Project Four" data-description="Deskripsi lengkap mengenai Project Four: selain html saya juga mempelajari tentang ccs style agar website yang saya buat lebih berwarna dan estetik">
+                <img src="sertifikat2.jpg" alt="Project 4">
+
+                <div class="portfolio-layer">
+                    <h4>Sertifikat</h4>
+                    <p>Dokumentasi sertifikat css.</p>
+                    <a href="#" class="project-btn">
+                        <i class='bx bx-link-external'></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MODAL POPUP DETAIL PROJECT -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3 id="modalTitle">Judul Proyek</h3>
+            <p id="modalDesc">ketahanan pangan sangat di butuhkan oleh karna itu saya belajar untuk menanam kangkung serta rempah rempah</p>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <p>
+            Terima kasih sudah mengunjungi website portofolioku.
+            Jangan ragu untuk menghubungiku!
+        </p>
+
+        <a href="https://wa.me/628979635865" class="btn">
+            Contact Me
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Smk Krian 1 Sidoarjo | Raditya Pratama Wijaya</p>
+        <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
